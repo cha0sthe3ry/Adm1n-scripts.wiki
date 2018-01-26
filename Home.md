@@ -1,0 +1,1 @@
+Welcome to the Adm1n-scripts wiki! The home of the backhander program and the attribrt program
